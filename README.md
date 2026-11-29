@@ -21,6 +21,8 @@ This list contains links to benchmarks and rankings of models, agents and other 
 - [Chartography](https://surgehq.ai/benchmarks/chartography) - A Benchmark for professional chart understanding. It tests whether frontier models can read the Kaplan-Meier curves, candlestick charts, contour maps, Sankey diagrams, Bode plots, and other specialized graphics that professionals use to make real decisions every day. It evaluates visual perception, domain-aware interpretation, and multi-step graphical reasoning.
 - [ZeroBench](https://zerobench.github.io/) - ZeroBench is a visual-reasoning benchmark built to stay "impossible" for contemporary large multimodal models: its questions span hard reasoning domains like aptitude, counting, spatial and transformation reasoning, with randomized answer options, and it is deliberately re-balanced as models improve so that even the strongest current models only solve a small fraction of them—making it useful for tracking progress at the frontier of multimodal intelligence.
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Maintainer-published benchmark and replay gallery for structured whiteboard explanations and drawings; not a general intelligence or classroom-outcome ranking.
 ## Agent Benchmarks
 
 - [OpenRouter Agent Rankings](https://openrouter.ai/apps/category/coding) - Agent rankings by tokens usage
