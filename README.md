@@ -25,3 +25,5 @@ This list contains links to benchmarks and rankings of models, agents and other 
 
 - [OpenRouter Agent Rankings](https://openrouter.ai/apps/category/coding) - Agent rankings by tokens usage
 - [DeepResearch Bench](https://huggingface.co/spaces/muset-ai/DeepResearch-Bench-Leaderboard) - The research aims to comprehensively evaluate the capabilities of Deep Research Agents
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - Scripted tutoring-agent behavior benchmark with code-judged permissions and source-quote checks; includes a no-network mock runner.
